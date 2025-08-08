@@ -12,7 +12,7 @@
 
 ### About
 
-Class provides filtering enumerator by [TUnaryFunctor](https://github.com/isemenkov/pascalutils/wiki/TUnaryFunctor).
+Class provides filtering enumerator by [TUnaryFunctor](https://github.com/LordVampir1983/pascalutils/wiki/TUnaryFunctor).
 
 ```pascal
 uses
@@ -22,15 +22,15 @@ type
   TFilterEnumerator<V; Iterator; Functor> = class
 ```
 
-`Iterator` is a [forward iterator](https://github.com/isemenkov/pascalutils/wiki/TForwardIterator) implemented object.
+`Iterator` is a [forward iterator](https://github.com/LordVampir1983/pascalutils/wiki/TForwardIterator) implemented object.
 
-`Functor` is a [unary functor](https://github.com/isemenkov/pascalutils/wiki/TUnaryFunctor) for filtering elements.
+`Functor` is a [unary functor](https://github.com/LordVampir1983/pascalutils/wiki/TUnaryFunctor) for filtering elements.
 
 
 
 ### TOptionalValue
 
-If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/isemenkov/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise V. 
+If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise V. 
 
 ```pascal
 uses
@@ -50,7 +50,7 @@ A new enumerator can be created by call its constructor.
 constructor Create (AIterator : Iterator; AFilter : Functor);
 ```
 
-`AIterator` is a [forward iterator](https://github.com/isemenkov/pascalutils/wiki/TForwardIterator) implemented object.
+`AIterator` is a [forward iterator](https://github.com/LordVampir1983/pascalutils/wiki/TForwardIterator) implemented object.
 
 `AFilter` is unary functor for filtering elements. 
 
@@ -94,7 +94,7 @@ end;
 
 ### Iterate
 
-It is possible to iterate for TFilterEnumerator values using `in` operator. Each value would present as [TFIlterEnumerator.TIterator](https://github.com/isemenkov/pascalutils/wiki/TFilterEnumerator#titerator) object.
+It is possible to iterate for TFilterEnumerator values using `in` operator. Each value would present as [TFIlterEnumerator.TIterator](https://github.com/LordVampir1983/pascalutils/wiki/TFilterEnumerator#titerator) object.
 
 ```pascal
 uses
