@@ -7,7 +7,7 @@
 
 ### About
 
-TPair is a class template that provides a way to store two different objects as a single unit. A pair is a specific case of a [TTuple](https://github.com/isemenkov/pascalutils/wiki/TTuple) with two elements.
+TPair is a class template that provides a way to store two different objects as a single unit. A pair is a specific case of a [TTuple](https://github.com/LordVampir1983/pascalutils/wiki/TTuple) with two elements.
 
 ```pascal
 uses
