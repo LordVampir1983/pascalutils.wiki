@@ -12,7 +12,7 @@
 
 ### About
 
-[API.CString](https://github.com/isemenkov/pascalutils/blob/master/source/utils.api.cstring.pas) is a wrapper around C language API cstring `char *` value.  
+[API.CString](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.api.cstring.pas) is a wrapper around C language API cstring `char *` value.  
 
 ```pascal
 uses
@@ -29,7 +29,7 @@ type
 
 ### PAnsiStringWrapper
 
-[PAnsiStringWrapper](https://github.com/isemenkov/pascalutils/blob/master/source/utils.api.cstring.pas) class is a thin wrapper around PAnsiChar which delete allocated memory on destructor.
+[PAnsiStringWrapper](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.api.cstring.pas) class is a thin wrapper around PAnsiChar which delete allocated memory on destructor.
 
 ```pascal
 uses
