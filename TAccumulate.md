@@ -52,7 +52,7 @@ type
   generic TAccumulate<V; Iterator; Functor> = class
 ```
 
-`Iterator` is a [forward iterator](https://github.com/isemenkov/pascalutils/wiki/TForwardIterator) implemented object.
+`Iterator` is a [forward iterator](https://github.com/LordVampir1983/pascalutils/wiki/TForwardIterator) implemented object.
 
 
 
@@ -64,7 +64,7 @@ A new accumulate object can be created by call its constructor.
 constructor Create (AIterator : Iterator; AInitial : V);
 ```
 
-`AIterator` is a [forward iterator](https://github.com/isemenkov/pascalutils/wiki/TForwardIterator) implemented object.
+`AIterator` is a [forward iterator](https://github.com/LordVampir1983/pascalutils/wiki/TForwardIterator) implemented object.
 
 `AInitial` is initial accumulate value.
 
