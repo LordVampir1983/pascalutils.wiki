@@ -172,7 +172,7 @@ end;
 
 ### TUnsortableFunctor
 
-It is a special compare functor that return 0 (zero) all times. Real values not used. This functor can be used for [containers](https://github.com/isemenkov/libpasc-algorithms/wiki) for unsortable values.
+It is a special compare functor that return 0 (zero) all times. Real values not used. This functor can be used for [containers](https://github.com/LordVampir1983/libpasc-algorithms/wiki) for unsortable values.
 
 ```pascal
 uses
