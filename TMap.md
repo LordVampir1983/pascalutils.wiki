@@ -23,15 +23,15 @@ type
   generic TMap<V; Iterator; Functor> = class
 ```
 
-`Iterator` is a [forward iterator](https://github.com/isemenkov/pascalutils/wiki/TForwardIterator) implemented object.
+`Iterator` is a [forward iterator](https://github.com/LordVampir1983/pascalutils/wiki/TForwardIterator) implemented object.
 
-`Functor` is a [unary functor](https://github.com/isemenkov/pascalutils/wiki/TUnaryFunctor) which applying to elements.
+`Functor` is a [unary functor](https://github.com/LordVampir1983/pascalutils/wiki/TUnaryFunctor) which applying to elements.
 
 
 
 ### TOptionalValue
 
-If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/isemenkov/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise V. 
+If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise V. 
 
 ```pascal
 uses
@@ -51,7 +51,7 @@ A new map object can be created by call its constructor.
 constructor Create (AIterator : Iterator; AFunctor : Functor);
 ```
 
-`AIterator` is a [forward iterator](https://github.com/isemenkov/pascalutils/wiki/TForwardIterator) implemented object.
+`AIterator` is a [forward iterator](https://github.com/LordVampir1983/pascalutils/wiki/TForwardIterator) implemented object.
 
 `AFunctor` is unary functor which applying to elements.
 
@@ -95,7 +95,7 @@ end;
 
 ### Iterate
 
-It is possible to iterate for TMap values using `in` operator. Each value would present as [TMap.TIterator](https://github.com/isemenkov/pascalutils/wiki/TMap#titerator) object.
+It is possible to iterate for TMap values using `in` operator. Each value would present as [TMap.TIterator](https://github.com/LordVampir1983/pascalutils/wiki/TMap#titerator) object.
 
 ```pascal
 uses
