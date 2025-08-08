@@ -29,7 +29,7 @@ type
 
 ### TOptionalValue
 
-If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptional](https://github.com/isemenkov/pascalutils/wiki/TOptional) wrapper, otherwise T. 
+If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptional](https://github.com/LordVampir1983/pascalutils/wiki/TOptional) wrapper, otherwise T. 
 
 ```pascal
 uses
@@ -189,7 +189,7 @@ type
   end;
 ```
 
-[TForwardIterator](https://github.com/isemenkov/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to forward side.
+[TForwardIterator](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to forward side.
 
 ###### Example
 
