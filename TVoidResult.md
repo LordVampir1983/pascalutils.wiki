@@ -11,7 +11,7 @@
 
 ### About
 
-TVoidResult contains Ok flag or error type like in GO or [Rust](https://doc.rust-lang.org/std/result/) languages. It is a specialized [TResult](https://github.com/isemenkov/pascalutils/wiki/TResult) type with no value.
+TVoidResult contains Ok flag or error type like in GO or [Rust](https://doc.rust-lang.org/std/result/) languages. It is a specialized [TResult](https://github.com/LordVampir1983/pascalutils/wiki/TResult) type with no value.
 
 ```pascal
 uses
