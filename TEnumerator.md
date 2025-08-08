@@ -23,13 +23,13 @@ type
   generic TEnumerator<V; Iterator> = class
 ```
 
-`Iterator` is a [forward iterator](https://github.com/isemenkov/pascalutils/wiki/TForwardIterator) implemented object.
+`Iterator` is a [forward iterator](https://github.com/LordVampir1983/pascalutils/wiki/TForwardIterator) implemented object.
 
 
 
 ### TOptionalValue
 
-If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/isemenkov/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise V. 
+If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise V. 
 
 ```pascal
 uses
@@ -49,7 +49,7 @@ A new enumerator can be created by call its constructor.
 constructor Create (AIterator : Iterator; AStartIndex : Integer = 0);
 ```
 
-`AIterator` is a [forward iterator](https://github.com/isemenkov/pascalutils/wiki/TForwardIterator) implemented object.
+`AIterator` is a [forward iterator](https://github.com/LordVampir1983/pascalutils/wiki/TForwardIterator) implemented object.
 
 `AStartIndex` is counter start index value.
 
@@ -80,7 +80,7 @@ end;
 
 ### Iterate
 
-It is possible to iterate for TEnumerator values using `in` operator. Each value would present as [TEnumerator.TIterator](https://github.com/isemenkov/pascalutils/wiki/TEnumerator#titerator) object.
+It is possible to iterate for TEnumerator values using `in` operator. Each value would present as [TEnumerator.TIterator](https://github.com/LordVampir1983/pascalutils/wiki/TEnumerator#titerator) object.
 
 ```pascal
 uses
